@@ -11,7 +11,7 @@ type ImageFormat = "auto" | "webp" | "jpg" | "png";
 
 export async function POST(request: NextRequest) {
   try {
-    // 1. Verify the logged-in user
+    
     const { userId } = await auth();
 
     if (!userId) {
