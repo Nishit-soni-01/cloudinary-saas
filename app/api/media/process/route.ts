@@ -21,7 +21,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 2. Check Cloudinary configuration
+    
     if (!CLOUD_NAME) {
       return NextResponse.json(
         { error: "Cloudinary configuration is missing." },
