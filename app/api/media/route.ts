@@ -16,7 +16,7 @@ export async function GET() {
       );
     }
 
-    // 2. Verify Cloudinary configuration
+    
     const cloudName = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
 
     if (!cloudName) {
