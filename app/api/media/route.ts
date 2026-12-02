@@ -26,7 +26,7 @@ export async function GET() {
       );
     }
 
-    // 3. Fetch images and videos belonging to this user
+    
     const [images, videos] = await Promise.all([
       prisma.image.findMany({
         where: { userId },
