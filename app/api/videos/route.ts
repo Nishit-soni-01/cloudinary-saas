@@ -6,7 +6,7 @@ export async function GET() {
   await connection();
 
   try {
-    // Authenticate the current user
+  
     const { userId } = await auth();
 
     if (!userId) {
