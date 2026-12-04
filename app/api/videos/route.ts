@@ -16,7 +16,7 @@ export async function GET() {
       );
     }
 
-    // Fetch only this user's videos
+    
     const videos = await prisma.video.findMany({
       where: {
         userId,
