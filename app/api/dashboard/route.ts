@@ -42,7 +42,7 @@ export async function GET() {
         where: { userId },
       }),
 
-      // Total image storage
+     
       prisma.image.aggregate({
         where: { userId },
         _sum: {
