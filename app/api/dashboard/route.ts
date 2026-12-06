@@ -50,7 +50,7 @@ export async function GET() {
         },
       }),
 
-      // Total video storage
+    
       prisma.video.aggregate({
         where: { userId },
         _sum: {
