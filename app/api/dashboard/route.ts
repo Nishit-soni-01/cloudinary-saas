@@ -85,7 +85,7 @@ export async function GET() {
         },
       }),
 
-      // Videos uploaded during the last 7 days
+      
       prisma.video.findMany({
         where: {
           userId,
