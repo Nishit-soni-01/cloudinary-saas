@@ -58,7 +58,7 @@ export async function GET() {
         },
       }),
 
-      // Latest images
+      
       prisma.image.findMany({
         where: { userId },
         orderBy: { createdAt: "desc" },
