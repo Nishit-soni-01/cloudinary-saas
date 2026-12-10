@@ -99,7 +99,7 @@ export async function GET() {
       }),
     ]);
 
-    // Calculate storage usage.
+    
     const imageStorageBytes = imageStorage._sum.size ?? 0;
     const videoStorageBytes = videoStorage._sum.originalSize ?? 0;
 
