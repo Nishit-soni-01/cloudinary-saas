@@ -133,7 +133,7 @@ export async function GET() {
       )
       .slice(0, 6);
 
-    // Prepare the last 7 days of upload activity.
+    
     const uploadActivity = Array.from(
       { length: 7 },
       (_, index) => {
