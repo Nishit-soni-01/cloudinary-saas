@@ -65,7 +65,7 @@ export async function GET() {
         take: 4,
       }),
 
-      // Latest videos
+      
       prisma.video.findMany({
         where: { userId },
         orderBy: { createdAt: "desc" },
