@@ -72,7 +72,7 @@ export async function GET() {
         take: 4,
       }),
 
-      // Images uploaded during the last 7 days
+      
       prisma.image.findMany({
         where: {
           userId,
