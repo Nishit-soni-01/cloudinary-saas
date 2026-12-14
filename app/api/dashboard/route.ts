@@ -106,7 +106,7 @@ export async function GET() {
     const totalStorageBytes =
       imageStorageBytes + videoStorageBytes;
 
-    // Combine recent images and videos.
+    
     const recentUploads = [
       ...recentImages.map((image) => ({
         id: image.id,
