@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 2. Verify Cloudinary credentials
+   
     const cloudName = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
     const apiKey = process.env.CLOUDINARY_API_KEY;
     const apiSecret = process.env.CLOUDINARY_API_SECRET;
