@@ -29,7 +29,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 3. Read processing options
+   
     const body = await request.json();
 
     const {
