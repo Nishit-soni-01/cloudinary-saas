@@ -39,7 +39,7 @@ export async function GET() {
       }),
     ]);
 
-    // 4. Format image assets
+  
     const imageAssets = images.map((image) => ({
       id: image.id,
       title:
