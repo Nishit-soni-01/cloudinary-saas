@@ -66,7 +66,7 @@ export async function DELETE(request: NextRequest) {
       { resource_type: resourceType }
     );
 
-    // Cloudinary returns "not found" if the asset was already removed.
+    
     if (
       cloudinaryResult.result !== "ok" &&
       cloudinaryResult.result !== "not found"
