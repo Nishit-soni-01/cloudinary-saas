@@ -83,7 +83,7 @@ export async function POST(request: NextRequest) {
         ? titleValue.trim().slice(0, 120)
         : null;
 
-    // 4. Convert image to buffer
+    
     const buffer = Buffer.from(await file.arrayBuffer());
 
     // 5. Upload directly to Cloudinary
