@@ -62,7 +62,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 5. Validate dimensions
+    
     const validDimension = (value: unknown) =>
       value === undefined ||
       value === null ||
