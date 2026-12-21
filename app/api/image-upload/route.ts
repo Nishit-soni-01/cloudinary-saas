@@ -86,7 +86,7 @@ export async function POST(request: NextRequest) {
     
     const buffer = Buffer.from(await file.arrayBuffer());
 
-    // 5. Upload directly to Cloudinary
+    
     const cloudinaryForm = new FormData();
 
     cloudinaryForm.append(
