@@ -52,7 +52,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 3. Read and validate form data
+    
     const formData = await request.formData();
     const file = formData.get("file");
     const titleValue = formData.get("title");
