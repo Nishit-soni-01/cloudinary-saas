@@ -128,7 +128,7 @@ export async function POST(request: NextRequest) {
     const result = responseBody as CloudinaryUploadResult;
     uploadedPublicId = result.public_id;
 
-    // 6. Save image metadata in PostgreSQL
+    
     const image = await prisma.image.create({
       data: {
         userId,
