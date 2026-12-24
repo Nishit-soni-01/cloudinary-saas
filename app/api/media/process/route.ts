@@ -47,7 +47,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 4. Find the image belonging to this user
+    
     const image = await prisma.image.findFirst({
       where: {
         id,
