@@ -150,7 +150,7 @@ export async function POST(request: NextRequest) {
         },
       });
 
-      // Notifications are enabled by default for users without preferences.
+      
       if (preferences?.uploadNotifications !== false) {
         await prisma.notification.create({
           data: {
