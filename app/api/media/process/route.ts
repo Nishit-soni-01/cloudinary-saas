@@ -79,7 +79,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 6. Validate quality
+    
     const validQuality =
       quality === "auto" ||
       (Number.isInteger(quality) &&
