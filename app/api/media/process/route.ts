@@ -93,7 +93,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 7. Validate output format
+    
     const allowedFormats: ImageFormat[] = [
       "auto",
       "webp",
