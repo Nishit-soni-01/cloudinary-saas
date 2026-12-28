@@ -57,7 +57,7 @@ export async function GET() {
       createdAt: image.createdAt,
     }));
 
-    // 5. Format video assets
+   
     const videoAssets = videos.map((video) => ({
       id: video.id,
       title: video.title,
