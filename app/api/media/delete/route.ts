@@ -79,7 +79,7 @@ export async function DELETE(request: NextRequest) {
       );
     }
 
-    // Delete the corresponding database record
+   
     if (image) {
       await prisma.image.delete({
         where: { id: image.id },
