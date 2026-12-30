@@ -108,7 +108,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // 8. Build Cloudinary transformations
+    
     const transformations: string[] = [];
 
     if (width || height) {
