@@ -134,7 +134,7 @@ export async function POST(request: NextRequest) {
       transformations.push("f_auto");
     }
 
-    // 9. Safely construct the Cloudinary image URL
+    
     const publicId = image.publicId
       .split("/")
       .map(encodeURIComponent)
