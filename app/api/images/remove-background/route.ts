@@ -55,7 +55,7 @@ export async function POST(request: NextRequest) {
     const transformedUrl =
       `https://res.cloudinary.com/${cloudName}/image/upload/e_background_removal/f_png/${image.publicId}`;
 
-    // Create background removal notification.
+    
     // Notification errors must not interrupt the main operation.
     try {
       const preferences = await prisma.userPreference.findUnique({
